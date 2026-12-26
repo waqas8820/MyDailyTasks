@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+</head>
+<body>
+
+<!-- Page Header -->
+<header>
+<h1>My Daily Tasks</h1>
+</header>
+
+<!-- Main Content Area -->
+
+<main>
+  <!-- Task Creation Section -->  
+  <!-- Add Task Form -->
+   <section aria-labelledby="add-task-heading">
+    <form class="task-form" id="taskForm">
+        <input type="text" id="taskTitle" placeholder="Enter task title..." required>
+        <input type="date" id="taskDueDate" required>
+        <select id="taskPriority">
+        <option value="Low">Low Priority</option>
+        <option value="Medium" selected>Medium Priority</option>
+        <option value="High">High Priority</option>
+        </select>
+        <button type="submit" >Add Task</button>
+    </form>
+   </section>
+  <!-- Filter Buttons -->
+  <div >
+    <button data-filter="all">All</button>
+    <button data-filter="active">Active</button>
+    <button data-filter="completed">Completed</button>
+  </div>
+
+  <!-- <ul class="task-list" id="taskList"></ul> -->
+  <!-- Task List Section -->
+  <sectio>
+  <ul >
+    <!-- Task 1 -->
+    <li >
+      <div >
+        <input type="checkbox" >
+        <span >Get up at your planned time</span>
+      </div>
+      <div >
+        <span >High</span>
+        <span >Dec 28, 2026</span>
+        <div >
+          <button >Edit</button>
+          <button >Delete</button>
+        </div>
+      </div>
+    </li>
+
+    <!-- Task 2 -->
+    <li >
+      <div >
+        <input type="checkbox" >
+        <span >Make the bed</span>
+      </div>
+      <div >
+        <span >Medium</span>
+        <span >Dec 29, 2026</span>
+        <div >
+          <button >Edit</button>
+          <button >Delete</button>
+        </div>
+      </div>
+    </li>
+
+    <!-- Task 3 -->
+    <li >
+      <div >
+        <input type="checkbox"  checked>
+        <span >Open the curtains and get some daylight</span>
+      </div>
+      <div >
+        <span >Low</span>
+        <span >Dec 26, 2026</span>
+        <div >
+          <button >Edit</button>
+          <button >Delete</button>
+        </div>
+      </div>
+    </li>
+
+    <!-- Task 4 -->
+    <li >
+      <div >
+        <input type="checkbox" >
+        <span >Drink a glass of water</span>
+      </div>
+      <div >
+        <span >High</span>
+        <span >Dec 30, 2026</span>
+        <div >
+          <button >Edit</button>
+          <button >Delete</button>
+        </div>
+      </div>
+    </li>
+
+    <!-- Task 5 -->
+    <li >
+      <div >
+        <input type="checkbox" >
+        <span >Brush your teeth</span>
+      </div>
+      <div >
+        <span >Low</span>
+        <span >Jan 02, 2027</span>
+        <div >
+          <button >Edit</button>
+          <button >Delete</button>
+        </div>
+      </div>
+    </li>
+  </ul>
+</sectio>
+</main>
+
+</body>
+</html>
